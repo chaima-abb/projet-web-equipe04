@@ -1,3 +1,10 @@
+
+
+/* =========================================
+   1. GLOBAL STYLE
+   General settings for the entire website
+========================================= */
+
 * {
     box-sizing: border-box;
 }
@@ -481,608 +488,260 @@ nav a:hover {
         flex-direction: column;
         gap: 25px;
     }
-} 
 
-/* ==========================
-   PAW & CO. CONTACT FORM
-========================== */
-
-#contact-section {
-    background-color: #f8f1e8;
-    padding: 65px 20px;
 }
 
-#contact-section .contact-card {
-    max-width: 850px;
-    margin: 0 auto;
-    padding: 45px;
-    background-color: #ffffff;
-    border-radius: 20px;
-    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
-}
-
-#contact-section .contact-heading {
-    text-align: center;
-    margin-bottom: 35px;
-}
-
-#contact-section .contact-heading p:first-child {
-    color: #b57b79;
-    letter-spacing: 3px;
-    font-size: 12px;
-    font-weight: bold;
-}
-
-#contact-section .contact-heading h2 {
-    color: #244536;
-    font-size: 30px;
-    margin: 15px 0;
-}
-
-#contact-section .contact-heading p:last-child {
-    color: #777777;
-}
-
-/* Form layout */
-
-#pet-contact-form {
-    display: flex;
-    flex-direction: column;
-    gap: 22px;
-}
-
-#pet-contact-form .contact-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
-}
-
-#pet-contact-form .contact-field {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-#pet-contact-form label {
-    color: #244536;
-    font-size: 14px;
-    font-weight: bold;
-}
-
-#pet-contact-form input[type="text"],
-#pet-contact-form input[type="email"],
-#pet-contact-form input[type="tel"],
-#pet-contact-form select,
-#pet-contact-form textarea {
-    width: 100%;
-    box-sizing: border-box;
-    padding: 14px;
-    border: 1px solid #e3ded5;
-    border-radius: 9px;
-    background-color: #fcfaf7;
-    font-size: 14px;
-    font-family: Arial, sans-serif;
-}
-
-#pet-contact-form textarea {
-    resize: vertical;
-}
-
-#pet-contact-form input:focus,
-#pet-contact-form select:focus,
-#pet-contact-form textarea:focus {
-    outline: none;
-    border-color: #244536;
-}
-
-/* Buttons */
-
-#pet-contact-form .contact-buttons {
-    display: flex;
-    gap: 15px;
-}
-
-#pet-contact-form .contact-buttons input {
-    padding: 14px 25px;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-    font-weight: bold;
-}
-
-#pet-contact-form input[type="submit"] {
-    background-color: #244536;
-    color: white;
-}
-
-#pet-contact-form input[type="reset"] {
-    background-color: #eee8df;
-    color: #244536;
-}
-
-/* Mobile */
-
-@media screen and (max-width: 700px) {
-
-    #contact-section .contact-card {
-        padding: 25px 18px;
-    }
-
-    #pet-contact-form .contact-row {
-        grid-template-columns: 1fr;
-    }
-
-    #pet-contact-form .contact-buttons {
-        flex-direction: column;
-    }
-    
-/* =========================================
+/* =========================
    ABOUT PAGE
-   Cette partie concerne la section principale
-   de la page About Us.
-========================================= */
+========================= */
 
-/* 
-   .about-hero :
-   Définit la disposition de la section principale.
-   display: flex permet de placer le texte et l'image
-   côte à côte.
-*/
 .about-hero {
-    background-color: #f8efe5; /* Couleur beige du fond */
-    padding: 80px 10%; /* Espace intérieur en haut, bas et côtés */
-    display: flex; /* Active Flexbox */
-    align-items: center; /* Centre verticalement les éléments */
-    justify-content: space-between; /* Sépare le texte et l'image */
-    gap: 50px; /* Espace entre le texte et l'image */
+    background-color: #f8efe5;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
 }
 
-/*
-   .about-content :
-   Définit la largeur maximale du bloc de texte.
-*/
 .about-content {
-    max-width: 520px; /* Limite la largeur du texte */
+    max-width: 520px;
 }
 
-/*
-   .subtitle :
-   Style des petits titres comme GET TO KNOW US.
-*/
 .subtitle {
-    color: #b58b8b; /* Couleur rose doux */
-    font-size: 13px; /* Taille du texte */
-    font-weight: bold; /* Texte en gras */
-    letter-spacing: 3px; /* Espace entre les lettres */
-    margin-bottom: 20px; /* Espace sous le titre */
-}
-
-/*
-   Style du grand titre de la section About.
-*/
-.about-content h1 {
-    color: #263f32; /* Vert foncé */
-    font-size: 46px; /* Taille du titre */
-    line-height: 1.2; /* Espace entre les lignes */
-    margin-bottom: 25px; /* Espace sous le titre */
-}
-
-/*
-   Style du paragraphe dans la section principale.
-   :not(.subtitle) permet de ne pas appliquer
-   ce style au petit titre.
-*/
-.about-content p:not(.subtitle) {
-    color: #777; /* Gris du texte */
-    font-size: 17px; /* Taille du paragraphe */
-    line-height: 1.8; /* Améliore la lisibilité */
-}
-
-/* 
-   Conteneur de l'image principale.
-*/
-.about-image {
-    flex: 1; /* Permet au bloc de prendre l'espace disponible */
-    max-width: 500px; /* Limite sa largeur */
-}
-
-/*
-   Style de l'image principale.
-*/
-.about-image img {
-    width: 100%; /* Image adaptée à la largeur du conteneur */
-    height: 380px; /* Hauteur fixe */
-    object-fit: cover; /* Remplit l'espace sans déformer l'image */
-    border-radius: 25px; /* Arrondit les coins */
-}
-
-
-/* =========================================
-   OUR STORY
-   Cette partie présente l'histoire de PAW & CO.
-========================================= */
-
-/*
-   Organisation de l'image et du texte côte à côte.
-*/
-.our-story {
-    padding: 90px 10%; /* Espace intérieur */
-    display: flex; /* Active Flexbox */
-    align-items: center; /* Centre les éléments verticalement */
-    gap: 70px; /* Espace entre les deux blocs */
-    background-color: #fffdf9; /* Fond blanc cassé */
-}
-
-/* Conteneur de l'image de Our Story */
-.story-image {
-    flex: 1; /* Prend une partie de l'espace disponible */
-}
-
-/* Image de la section Our Story */
-.story-image img {
-    width: 100%; /* Prend toute la largeur disponible */
-    height: 350px; /* Hauteur de l'image */
-    object-fit: cover; /* Évite la déformation */
-    border-radius: 25px; /* Coins arrondis */
-}
-
-/* Conteneur du texte de Our Story */
-.story-content {
-    flex: 1; /* Donne une largeur flexible au texte */
-}
-
-/* Grand titre de Our Story */
-.story-content h2 {
-    color: #263f32; /* Vert foncé */
-    font-size: 35px; /* Taille du titre */
-    margin-bottom: 25px; /* Espace sous le titre */
-}
-
-/* Paragraphes de Our Story */
-.story-content p:not(.subtitle) {
-    color: #777; /* Couleur grise */
-    font-size: 16px; /* Taille du texte */
-    line-height: 1.9; /* Espace entre les lignes */
-    margin-bottom: 15px; /* Espace entre les paragraphes */
-}
-
-
-
-/* =====================================
-   1. STYLE GENERAL
-===================================== */
-
-/* Appliquer ces règles à toute la page */
-body {
-    margin: 0; /* Supprimer les marges par défaut */
-    padding: 0; /* Supprimer les espacements intérieurs */
-    font-family: Arial, sans-serif; /* Définir la police */
-    background-color: #fbf5ec; /* Couleur beige du fond */
-    color: #304638; /* Couleur principale du texte */
-    line-height: 1.7; /* Améliorer l'espace entre les lignes */
-}
-
-/* Calculer correctement les dimensions des éléments */
-* {
-    box-sizing: border-box;
-}
-
-/* Supprimer les marges supérieures des titres et paragraphes */
-h1, h2, h3, p {
-    margin-top: 0;
-}
-
-/* Style général des titres secondaires */
-h2 {
-    font-size: 32px; /* Taille du titre */
-    color: #304638; /* Couleur vert foncé */
-    margin-bottom: 15px; /* Espace sous le titre */
-}
-
-/* Style général des paragraphes */
-p {
-    color: #666; /* Couleur gris foncé */
-    font-size: 16px; /* Taille du texte */
-}
-
-
-/* =====================================
-   2. HEADER ET NAVIGATION
-===================================== */
-
-/* Organiser la barre de navigation */
-header {
-    background-color: #263f32; /* Fond vert foncé */
-    padding: 20px 7%; /* Espacement intérieur */
-    display: flex; /* Aligner les éléments horizontalement */
-    justify-content: space-between; /* Séparer le logo et le menu */
-    align-items: center; /* Centrer verticalement les éléments */
-}
-
-/* Modifier la couleur du logo */
-header h2,
-header .logo {
-    color: white; /* Texte blanc */
-    margin: 0; /* Supprimer la marge */
-}
-
-/* Organiser les liens du menu */
-nav {
-    display: flex; /* Afficher les liens sur une ligne */
-    gap: 30px; /* Espace entre les liens */
-}
-
-/* Style des liens de navigation */
-nav a {
-    color: white; /* Couleur blanche */
-    text-decoration: none; /* Supprimer le soulignement */
-    font-weight: bold; /* Mettre le texte en gras */
-    transition: 0.3s; /* Ajouter une transition douce */
-}
-
-/* Changer la couleur au passage de la souris */
-nav a:hover {
-    color: #e8b7bd; /* Couleur rose */
-}
-
-
-/* =====================================
-   3. HERO SECTION
-===================================== */
-
-/* Organiser la première section de la page */
-.about-hero {
-    padding: 65px 8%; /* Espacement intérieur */
-    display: flex; /* Placer le texte et l'image côte à côte */
-    align-items: center; /* Centrer verticalement */
-    justify-content: space-between; /* Répartir l'espace */
-    gap: 45px; /* Espace entre le texte et l'image */
-}
-
-/* Donner de l'espace au contenu textuel */
-.about-content {
-    flex: 1; /* Occuper l'espace disponible */
-}
-
-/* Style du petit texte au-dessus du titre */
-.subtitle {
-    color: #bb858d; /* Couleur rose */
-    font-size: 14px; /* Petite taille */
-    font-weight: bold; /* Texte en gras */
-    letter-spacing: 3px; /* Espacer les lettres */
-    text-transform: uppercase; /* Mettre en majuscules */
-}
-
-/* Style du grand titre principal */
-.about-content h1 {
-    font-size: 46px; /* Grande taille */
-    line-height: 1.2; /* Réduire l'espace entre les lignes */
-    margin: 20px 0; /* Ajouter des marges verticales */
-    color: #263f32; /* Vert foncé */
-}
-
-/* Limiter la largeur du paragraphe */
-.about-content p {
-    max-width: 480px; /* Définir une largeur maximale */
-}
-
-/* Organiser l'image principale */
-.about-image {
-    width: 48%; /* Occuper 48% de la largeur */
-    height: 390px; /* Définir la hauteur */
-    object-fit: cover; /* Remplir le cadre sans déformation */
-    border-radius: 20px; /* Arrondir les coins */
-}
-
-
-/* =====================================
-   4. OUR STORY
-===================================== */
-
-/* Organiser la section Notre histoire */
-.our-story {
-    padding: 70px 8%; /* Espacement intérieur */
-    background-color: #fffdf9; /* Fond blanc cassé */
-    display: flex; /* Placer l'image et le texte côte à côte */
-    align-items: center; /* Centrer verticalement */
-    gap: 55px; /* Espace entre les éléments */
-}
-
-/* Style de l'image de cette section */
-.story-image {
-    width: 45%; /* Largeur de l'image */
-    height: 350px; /* Hauteur de l'image */
-    object-fit: cover; /* Adapter l'image au cadre */
-    border-radius: 20px; /* Coins arrondis */
-}
-
-/* Organiser le texte de la section */
-.story-content {
-    flex: 1; /* Utiliser l'espace disponible */
-}
-
-/* Ajouter un espace sous le titre */
-.story-content h2 {
+    color: #b58b8b;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
     margin-bottom: 20px;
 }
 
+.about-content h1 {
+    color: #263f32;
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
 
-/* =====================================
-   5. OUR MISSION
-===================================== */
+.about-content p:not(.subtitle) {
+    color: #777;
+    font-size: 17px;
+    line-height: 1.8;
+}
 
-/* Présenter la mission au centre */
+.about-image {
+    flex: 1;
+    max-width: 500px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+
+/* =========================
+   OUR STORY
+========================= */
+
+.our-story {
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    background-color: #fffdf9;
+}
+
+.story-image {
+    flex: 1;
+}
+
+.story-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.story-content {
+    flex: 1;
+}
+
+.story-content h2 {
+    color: #263f32;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.story-content p:not(.subtitle) {
+    color: #777;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   OUR MISSION
+========================= */
+
 .our-mission {
-    padding: 65px 15%; /* Espacement intérieur */
-    text-align: center; /* Centrer le texte */
-    background-color: #e9eee5; /* Fond vert très clair */
+    background-color: #e9eee5;
+    padding: 80px 15%;
+    text-align: center;
 }
 
-/* Limiter la largeur du paragraphe */
-.our-mission p {
-    max-width: 700px; /* Largeur maximale */
-    margin: auto; /* Centrer le paragraphe */
+.our-mission h2 {
+    color: #263f32;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.our-mission p:not(.subtitle) {
+    max-width: 700px;
+    margin: auto;
+    color: #666;
+    font-size: 17px;
+    line-height: 1.8;
 }
 
 
-/* =====================================
-   6. WHAT WE OFFER
-===================================== */
+/* =========================
+   WHAT WE OFFER
+========================= */
 
-/* Organiser la section des services */
 .what-we-offer {
-    padding: 70px 8%; /* Espacement intérieur */
-    text-align: center; /* Centrer le contenu */
+    background-color: #f8efe5;
+    padding: 85px 8%;
+    text-align: center;
 }
 
-/* Organiser les quatre cartes */
+.what-we-offer h2 {
+    color: #263f32;
+    font-size: 36px;
+    margin-bottom: 45px;
+}
+
 .offer-container {
-    display: grid; /* Utiliser une grille */
-    grid-template-columns: repeat(4, 1fr); /* Quatre colonnes égales */
-    gap: 22px; /* Espace entre les cartes */
-    margin-top: 35px; /* Espace au-dessus des cartes */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
 }
 
-/* Style de chaque carte */
 .offer-card {
-    background-color: #fffdf9; /* Fond blanc cassé */
-    padding: 30px 20px; /* Espacement intérieur */
-    border-radius: 18px; /* Coins arrondis */
-    border: 1px solid #f0e5dc; /* Bordure légère */
-    transition: 0.3s; /* Animation douce */
+    background-color: white;
+    padding: 35px 20px;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
 }
 
-/* Effet au passage de la souris */
 .offer-card:hover {
-    transform: translateY(-7px); /* Déplacer la carte vers le haut */
-    box-shadow: 0 10px 25px rgba(38, 63, 50, 0.10); /* Ajouter une ombre */
+    transform: translateY(-8px);
 }
 
-/* Style des titres des cartes */
 .offer-card h3 {
-    color: #bb858d; /* Couleur rose */
-    font-size: 20px; /* Taille du titre */
-    margin-bottom: 12px; /* Espace sous le titre */
+    color: #263f32;
+    font-size: 21px;
+    margin-bottom: 15px;
 }
 
-/* Style des paragraphes des cartes */
 .offer-card p {
-    font-size: 14px; /* Taille du texte */
+    color: #888;
+    font-size: 15px;
+    line-height: 1.6;
 }
 
 
-/* =====================================
-   7. OUR PROMISE
-===================================== */
+/* =========================
+   OUR PROMISE
+========================= */
 
-/* Créer une section de conclusion */
 .our-promise {
-    padding: 65px 15%; /* Espacement intérieur */
-    text-align: center; /* Centrer le contenu */
-    background-color: #263f32; /* Fond vert foncé */
+    background-color: #263f32;
+    padding: 75px 15%;
+    text-align: center;
+    color: white;
 }
 
-/* Couleur du titre */
 .our-promise h2 {
-    color: white; /* Titre blanc */
+    font-size: 35px;
+    margin-bottom: 20px;
 }
 
-/* Couleur du paragraphe */
 .our-promise p {
-    color: #f4e9e4; /* Texte beige clair */
+    color: #e5e5e5;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.our-promise h3 {
+    color: #e5b6b6;
+    font-size: 17px;
 }
 
 
-/* =====================================
-   8. FOOTER
-===================================== */
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
 
-/* Organiser le pied de page */
-footer {
-    background-color: #1e3328; /* Fond vert foncé */
-    color: white; /* Texte blanc */
-    text-align: center; /* Centrer le texte */
-    padding: 25px; /* Espacement intérieur */
-}
-
-/* Style du texte du footer */
-footer p {
-    color: #eee5df; /* Couleur beige clair */
-    margin: 0; /* Supprimer la marge */
-}
-
-
-/* =====================================
-   9. RESPONSIVE DESIGN
-===================================== */
-
-/* Adapter le site aux écrans de taille moyenne */
 @media (max-width: 900px) {
 
-    /* Afficher deux cartes par ligne */
-    .offer-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    /* Réduire l'espace entre les éléments */
     .about-hero,
     .our-story {
-        gap: 30px;
+        flex-direction: column;
+        padding: 60px 7%;
+        text-align: center;
     }
 
-    /* Réduire la taille du grand titre */
     .about-content h1 {
         font-size: 36px;
     }
-}
 
-/* Adapter le site aux téléphones */
-@media (max-width: 600px) {
-
-    /* Organiser le header verticalement */
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    /* Permettre aux liens de passer à la ligne */
-    nav {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
-
-    /* Afficher le texte et l'image verticalement */
-    .about-hero,
-    .our-story {
-        flex-direction: column;
-        padding: 45px 6%;
-    }
-
-    /* Adapter les images à la largeur du téléphone */
     .about-image,
     .story-image {
         width: 100%;
+    }
+
+    .offer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+
+    .about-hero {
+        padding: 45px 6%;
+    }
+
+    .about-content h1 {
+        font-size: 30px;
+    }
+
+    .about-image img,
+    .story-image img {
         height: 260px;
     }
 
-    /* Réduire la taille du titre */
-    .about-content h1 {
-        font-size: 32px;
+    .our-story {
+        padding: 55px 6%;
     }
 
-    /* Afficher une seule carte par ligne */
+    .our-mission,
+    .what-we-offer,
+    .our-promise {
+        padding: 55px 7%;
+    }
+
     .offer-container {
         grid-template-columns: 1fr;
     }
 
-    /* Réduire les espacements des sections */
-    .our-mission,
-    .our-promise {
-        padding: 45px 7%;
+    .our-promise h2 {
+        font-size: 27px;
     }
 }
-
 
 /* =====================================
    CORRECTIONS POUR ABOUT US
@@ -1183,4 +842,626 @@ header nav .logo {
     .about-content h1 {
         font-size: 32px;
     }
+}
+
+/* =====================================
+   CORRECTIONS POUR ABOUT US
+===================================== */
+
+/* Style de la navigation */
+header nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Style du logo */
+header nav .logo {
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #e8b7bd;
+}
+
+/* Adapter les images à leurs conteneurs */
+.about-image,
+.story-image {
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.about-image img,
+.story-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Donner une bonne taille aux images */
+.about-image {
+    width: 48%;
+    height: 390px;
+}
+
+.story-image {
+    width: 45%;
+    height: 350px;
+}
+
+/* Améliorer les titres */
+.about-content h1 {
+    max-width: 550px;
+}
+
+/* Ajouter un espace entre les sections */
+.our-story,
+.what-we-offer {
+    position: relative;
+}
+
+/* Style du titre final */
+.our-promise h3 {
+    color: #e8b7bd;
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+/* Navigation sur tablette et téléphone */
+@media (max-width: 900px) {
+
+    header nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    header nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .about-image,
+    .story-image {
+        width: 100%;
+        height: 260px;
+    }
+
+    .about-content h1 {
+        font-size: 32px;
+    }
+}
+
+/* =========================================
+   PAW & CO. - ADOPTION PAGE
+   Design: Pastel Premium
+========================================= */
+
+
+/* =========================================
+   1. GENERAL SETTINGS
+========================================= */
+
+/* Appliquer les règles générales à la page */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fbf5ec;
+    color: #304638;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+/* Calculer les dimensions correctement */
+* {
+    box-sizing: border-box;
+}
+
+/* Style des titres */
+h1, h2, h3 {
+    color: #263f32;
+}
+
+/* Style des paragraphes */
+p {
+    color: #666;
+}
+
+
+/* =========================================
+   2. HEADER AND NAVIGATION
+========================================= */
+
+/* Organiser la barre de navigation */
+header nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Style du logo */
+header nav .logo {
+    color: #e8b7bd;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Organiser les liens du menu */
+header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Style des liens */
+header nav ul a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Effet au passage de la souris */
+header nav ul a:hover {
+    color: #e8b7bd;
+}
+
+
+/* =========================================
+   3. HERO SECTION
+========================================= */
+
+/* Organiser la section principale */
+.adoption-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 70px 8%;
+    background-color: #fbf5ec;
+}
+
+/* Organiser le contenu textuel */
+.adoption-hero-content {
+    flex: 1;
+}
+
+/* Style du petit titre */
+.adoption-hero-content .subtitle {
+    color: #bb858d;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* Style du titre principal */
+.adoption-hero-content h1 {
+    color: #263f32;
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+/* Style du texte descriptif */
+.adoption-hero-content p {
+    max-width: 450px;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Style du bouton principal */
+.adoption-btn {
+    display: inline-block;
+    background-color: #263f32;
+    color: white;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 30px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Animation du bouton */
+.adoption-btn:hover {
+    background-color: #bb858d;
+    transform: translateY(-3px);
+}
+
+/* Conteneur de l'image principale */
+.adoption-hero-image {
+    flex: 1;
+    max-width: 520px;
+    height: 370px;
+    overflow: hidden;
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(38, 63, 50, 0.12);
+}
+
+/* Adapter l'image au conteneur */
+.adoption-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* =========================================
+   4. PETS SECTION
+========================================= */
+
+/* Organiser la section des animaux */
+.pets-section {
+    padding: 75px 8%;
+    text-align: center;
+    background-color: #fffdf9;
+}
+
+/* Style du petit titre */
+.pets-section .subtitle {
+    color: #bb858d;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* Style du titre de la section */
+.pets-section h2 {
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+/* Description de la section */
+.section-description {
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+/* Organiser les cartes des animaux */
+.pets-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Style de chaque carte */
+.pet-card {
+    background-color: #fbf5ec;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #f0e5dc;
+    box-shadow: 0 5px 20px rgba(38, 63, 50, 0.07);
+    transition: 0.3s;
+    text-align: left;
+}
+
+/* Effet au passage de la souris */
+.pet-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(38, 63, 50, 0.13);
+}
+
+/* Fixer la taille des photos */
+.pet-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Espacement du contenu de la carte */
+.pet-info {
+    padding: 22px;
+}
+
+/* Style de la catégorie CAT ou DOG */
+.pet-type {
+    color: #bb858d;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Style du nom de l'animal */
+.pet-info h3 {
+    color: #263f32;
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+/* Style des informations */
+.pet-info p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* Bouton Adopt Me */
+.pet-btn {
+    display: inline-block;
+    background-color: #263f32;
+    color: white;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 25px;
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Changer la couleur du bouton */
+.pet-btn:hover {
+    background-color: #bb858d;
+}
+
+
+/* =========================================
+   5. WELCOME GIFT SECTION
+========================================= */
+
+/* Organiser l'image et le texte */
+.welcome-gift {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    padding: 75px 8%;
+    background-color: #e9eee5;
+}
+
+/* Conteneur de l'image */
+.gift-image {
+    width: 45%;
+    max-width: 450px;
+    height: 320px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+/* Adapter l'image du cadeau */
+.gift-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Organiser le texte du cadeau */
+.gift-content {
+    flex: 1;
+}
+
+/* Petit titre de la section */
+.gift-content .subtitle {
+    color: #bb858d;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* Titre du cadeau */
+.gift-content h2 {
+    font-size: 32px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+/* Paragraphe du cadeau */
+.gift-content p {
+    font-size: 15px;
+}
+
+/* Liste des cadeaux gratuits */
+.gift-content ul {
+    padding-left: 22px;
+    color: #666;
+    line-height: 2;
+}
+
+/* Mettre en valeur le message final */
+.gift-highlight {
+    color: #bb858d;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   6. ADOPTION MESSAGE
+========================================= */
+
+/* Organiser la section finale */
+.adoption-message {
+    padding: 75px 15%;
+    text-align: center;
+    background-color: #fffdf9;
+}
+
+/* Petit titre de la section */
+.adoption-message .subtitle {
+    color: #bb858d;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* Titre principal */
+.adoption-message h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+/* Texte descriptif */
+.adoption-message p {
+    max-width: 700px;
+    margin: 15px auto 25px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   7. FOOTER
+========================================= */
+
+/* Style du pied de page */
+footer {
+    background-color: #1e3328;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Style du texte du footer */
+footer p {
+    color: #eee5df;
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   8. RESPONSIVE DESIGN - TABLETS
+========================================= */
+
+/* Adapter la page aux écrans moyens */
+@media (max-width: 900px) {
+
+    /* Réduire les espaces du Hero */
+    .adoption-hero {
+        gap: 30px;
+        padding: 50px 6%;
+    }
+
+    /* Réduire la taille du titre */
+    .adoption-hero-content h1 {
+        font-size: 38px;
+    }
+
+    /* Afficher deux cartes par ligne */
+    .pets-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Réduire l'espace du cadeau */
+    .welcome-gift {
+        gap: 30px;
+    }
+
+}
+
+
+/* =========================================
+   9. RESPONSIVE DESIGN - MOBILE
+========================================= */
+
+/* Adapter la page aux téléphones */
+@media (max-width: 600px) {
+
+    /* Organiser le menu verticalement */
+    header nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    /* Permettre aux liens de passer à la ligne */
+    header nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Afficher le Hero verticalement */
+    .adoption-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 6%;
+    }
+
+    /* Centrer le paragraphe */
+    .adoption-hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Réduire le titre */
+    .adoption-hero-content h1 {
+        font-size: 34px;
+    }
+
+    /* Adapter l'image principale */
+    .adoption-hero-image {
+        width: 100%;
+        height: 270px;
+    }
+
+    /* Réduire les espacements de la galerie */
+    .pets-section {
+        padding: 50px 6%;
+    }
+
+    /* Afficher une seule carte par ligne */
+    .pets-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Réduire la hauteur des images */
+    .pet-card img {
+        height: 240px;
+    }
+
+    /* Organiser la section cadeau verticalement */
+    .welcome-gift {
+        flex-direction: column;
+        padding: 45px 6%;
+    }
+
+    /* Adapter l'image du cadeau */
+    .gift-image {
+        width: 100%;
+        height: 250px;
+    }
+
+    /* Centrer le texte du cadeau */
+    .gift-content {
+        text-align: center;
+    }
+
+    /* Aligner la liste à gauche */
+    .gift-content ul {
+        display: inline-block;
+        text-align: left;
+    }
+
+    /* Adapter la section finale */
+    .adoption-message {
+        padding: 50px 7%;
+    }
+
+    .adoption-message h2 {
+        font-size: 29px;
+    }
+
 }
