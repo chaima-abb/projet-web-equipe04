@@ -615,6 +615,343 @@ nav a:hover {
     #pet-contact-form .contact-buttons {
         flex-direction: column;
     }
+    
+/* =========================================
+   ABOUT PAGE
+   Cette partie concerne la section principale
+   de la page About Us.
+========================================= */
+
+/* 
+   .about-hero :
+   Définit la disposition de la section principale.
+   display: flex permet de placer le texte et l'image
+   côte à côte.
+*/
+.about-hero {
+    background-color: #f8efe5; /* Couleur beige du fond */
+    padding: 80px 10%; /* Espace intérieur en haut, bas et côtés */
+    display: flex; /* Active Flexbox */
+    align-items: center; /* Centre verticalement les éléments */
+    justify-content: space-between; /* Sépare le texte et l'image */
+    gap: 50px; /* Espace entre le texte et l'image */
+}
+
+/*
+   .about-content :
+   Définit la largeur maximale du bloc de texte.
+*/
+.about-content {
+    max-width: 520px; /* Limite la largeur du texte */
+}
+
+/*
+   .subtitle :
+   Style des petits titres comme GET TO KNOW US.
+*/
+.subtitle {
+    color: #b58b8b; /* Couleur rose doux */
+    font-size: 13px; /* Taille du texte */
+    font-weight: bold; /* Texte en gras */
+    letter-spacing: 3px; /* Espace entre les lettres */
+    margin-bottom: 20px; /* Espace sous le titre */
+}
+
+/*
+   Style du grand titre de la section About.
+*/
+.about-content h1 {
+    color: #263f32; /* Vert foncé */
+    font-size: 46px; /* Taille du titre */
+    line-height: 1.2; /* Espace entre les lignes */
+    margin-bottom: 25px; /* Espace sous le titre */
+}
+
+/*
+   Style du paragraphe dans la section principale.
+   :not(.subtitle) permet de ne pas appliquer
+   ce style au petit titre.
+*/
+.about-content p:not(.subtitle) {
+    color: #777; /* Gris du texte */
+    font-size: 17px; /* Taille du paragraphe */
+    line-height: 1.8; /* Améliore la lisibilité */
+}
+
+/* 
+   Conteneur de l'image principale.
+*/
+.about-image {
+    flex: 1; /* Permet au bloc de prendre l'espace disponible */
+    max-width: 500px; /* Limite sa largeur */
+}
+
+/*
+   Style de l'image principale.
+*/
+.about-image img {
+    width: 100%; /* Image adaptée à la largeur du conteneur */
+    height: 380px; /* Hauteur fixe */
+    object-fit: cover; /* Remplit l'espace sans déformer l'image */
+    border-radius: 25px; /* Arrondit les coins */
+}
+
+
+/* =========================================
+   OUR STORY
+   Cette partie présente l'histoire de PAW & CO.
+========================================= */
+
+/*
+   Organisation de l'image et du texte côte à côte.
+*/
+.our-story {
+    padding: 90px 10%; /* Espace intérieur */
+    display: flex; /* Active Flexbox */
+    align-items: center; /* Centre les éléments verticalement */
+    gap: 70px; /* Espace entre les deux blocs */
+    background-color: #fffdf9; /* Fond blanc cassé */
+}
+
+/* Conteneur de l'image de Our Story */
+.story-image {
+    flex: 1; /* Prend une partie de l'espace disponible */
+}
+
+/* Image de la section Our Story */
+.story-image img {
+    width: 100%; /* Prend toute la largeur disponible */
+    height: 350px; /* Hauteur de l'image */
+    object-fit: cover; /* Évite la déformation */
+    border-radius: 25px; /* Coins arrondis */
+}
+
+/* Conteneur du texte de Our Story */
+.story-content {
+    flex: 1; /* Donne une largeur flexible au texte */
+}
+
+/* Grand titre de Our Story */
+.story-content h2 {
+    color: #263f32; /* Vert foncé */
+    font-size: 35px; /* Taille du titre */
+    margin-bottom: 25px; /* Espace sous le titre */
+}
+
+/* Paragraphes de Our Story */
+.story-content p:not(.subtitle) {
+    color: #777; /* Couleur grise */
+    font-size: 16px; /* Taille du texte */
+    line-height: 1.9; /* Espace entre les lignes */
+    margin-bottom: 15px; /* Espace entre les paragraphes */
+}
+
+
+/* =========================================
+   OUR MISSION
+   Présente la mission de notre boutique.
+========================================= */
+
+/* Section de la mission */
+.our-mission {
+    background-color: #e9eee5; /* Fond vert très clair */
+    padding: 80px 15%; /* Espace intérieur */
+    text-align: center; /* Centre le contenu */
+}
+
+/* Titre Our Mission */
+.our-mission h2 {
+    color: #263f32; /* Vert foncé */
+    font-size: 36px; /* Taille du titre */
+    margin-bottom: 20px; /* Espace sous le titre */
+}
+
+/* Paragraphe de la mission */
+.our-mission p:not(.subtitle) {
+    max-width: 700px; /* Limite la largeur du paragraphe */
+    margin: auto; /* Centre le paragraphe */
+    color: #666; /* Couleur grise */
+    font-size: 17px; /* Taille du texte */
+    line-height: 1.8; /* Espace entre les lignes */
+}
+
+
+/* =========================================
+   WHAT WE OFFER
+   Présente les produits et avantages proposés.
+========================================= */
+
+/* Section What We Offer */
+.what-we-offer {
+    background-color: #f8efe5; /* Fond beige */
+    padding: 85px 8%; /* Espace intérieur */
+    text-align: center; /* Centre les éléments */
+}
+
+/* Titre What We Offer */
+.what-we-offer h2 {
+    color: #263f32; /* Vert foncé */
+    font-size: 36px; /* Taille du titre */
+    margin-bottom: 45px; /* Espace sous le titre */
+}
+
+/*
+   Conteneur des quatre cartes.
+   CSS Grid permet de créer une grille
+   avec quatre colonnes de même largeur.
+*/
+.offer-container {
+    display: grid; /* Active CSS Grid */
+    grid-template-columns: repeat(4, 1fr); /* Quatre colonnes égales */
+    gap: 22px; /* Espace entre les cartes */
+}
+
+/* Style général de chaque carte */
+.offer-card {
+    background-color: white; /* Fond blanc */
+    padding: 35px 20px; /* Espace intérieur de la carte */
+    border-radius: 20px; /* Coins arrondis */
+    transition: transform 0.3s ease; /* Animation fluide */
+}
+
+/*
+   Effet au passage de la souris :
+   la carte se déplace légèrement vers le haut.
+*/
+.offer-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Titres des cartes */
+.offer-card h3 {
+    color: #263f32; /* Vert foncé */
+    font-size: 21px; /* Taille du titre */
+    margin-bottom: 15px; /* Espace sous le titre */
+}
+
+/* Descriptions des cartes */
+.offer-card p {
+    color: #888; /* Gris clair */
+    font-size: 15px; /* Taille du texte */
+    line-height: 1.6; /* Espace entre les lignes */
+}
+
+
+/* =========================================
+   OUR PROMISE
+   Section finale avec le slogan de la marque.
+========================================= */
+
+/* Fond et disposition de la section finale */
+.our-promise {
+    background-color: #263f32; /* Fond vert foncé */
+    padding: 75px 15%; /* Espace intérieur */
+    text-align: center; /* Centre le contenu */
+    color: white; /* Couleur du texte par défaut */
+}
+
+/* Titre principal */
+.our-promise h2 {
+    font-size: 35px; /* Taille du titre */
+    margin-bottom: 20px; /* Espace sous le titre */
+}
+
+/* Paragraphe */
+.our-promise p {
+    color: #e5e5e5; /* Gris très clair */
+    font-size: 16px; /* Taille du texte */
+    margin-bottom: 25px; /* Espace sous le paragraphe */
+}
+
+/* Slogan de PAW & CO. */
+.our-promise h3 {
+    color: #e5b6b6; /* Rose doux */
+    font-size: 17px; /* Taille du slogan */
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+   Adapte la page aux tablettes et téléphones.
+========================================= */
+
+/*
+   @media (max-width: 900px) :
+   Ces règles s'appliquent lorsque la largeur
+   de l'écran est inférieure ou égale à 900px.
+*/
+@media (max-width: 900px) {
+
+    /* Les sections deviennent verticales */
+    .about-hero,
+    .our-story {
+        flex-direction: column; /* Image sous le texte */
+        padding: 60px 7%; /* Réduit les marges */
+        text-align: center; /* Centre le texte */
+    }
+
+    /* Réduit la taille du grand titre */
+    .about-content h1 {
+        font-size: 36px;
+    }
+
+    /* Les images occupent toute la largeur */
+    .about-image,
+    .story-image {
+        width: 100%;
+    }
+
+    /* La grille passe à deux colonnes */
+    .offer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/*
+   @media (max-width: 550px) :
+   Ces règles s'appliquent aux petits écrans.
+*/
+@media (max-width: 550px) {
+
+    /* Réduit les espaces de la section principale */
+    .about-hero {
+        padding: 45px 6%;
+    }
+
+    /* Réduit davantage le titre */
+    .about-content h1 {
+        font-size: 30px;
+    }
+
+    /* Réduit la hauteur des images */
+    .about-image img,
+    .story-image img {
+        height: 260px;
+    }
+
+    /* Réduit les espaces de Our Story */
+    .our-story {
+        padding: 55px 6%;
+    }
+
+    /* Réduit les espaces des autres sections */
+    .our-mission,
+    .what-we-offer,
+    .our-promise {
+        padding: 55px 7%;
+    }
+
+    /* Les cartes s'affichent sur une seule colonne */
+    .offer-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Réduit le titre final */
+    .our-promise h2 {
+        font-size: 27px;
+    }
+}
+
 
 }
 
