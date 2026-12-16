@@ -747,213 +747,338 @@ nav a:hover {
 }
 
 
-/* =========================================
-   OUR MISSION
-   Présente la mission de notre boutique.
-========================================= */
 
-/* Section de la mission */
-.our-mission {
-    background-color: #e9eee5; /* Fond vert très clair */
-    padding: 80px 15%; /* Espace intérieur */
-    text-align: center; /* Centre le contenu */
+/* =====================================
+   1. STYLE GENERAL
+===================================== */
+
+/* Appliquer ces règles à toute la page */
+body {
+    margin: 0; /* Supprimer les marges par défaut */
+    padding: 0; /* Supprimer les espacements intérieurs */
+    font-family: Arial, sans-serif; /* Définir la police */
+    background-color: #fbf5ec; /* Couleur beige du fond */
+    color: #304638; /* Couleur principale du texte */
+    line-height: 1.7; /* Améliorer l'espace entre les lignes */
 }
 
-/* Titre Our Mission */
-.our-mission h2 {
-    color: #263f32; /* Vert foncé */
-    font-size: 36px; /* Taille du titre */
-    margin-bottom: 20px; /* Espace sous le titre */
+/* Calculer correctement les dimensions des éléments */
+* {
+    box-sizing: border-box;
 }
 
-/* Paragraphe de la mission */
-.our-mission p:not(.subtitle) {
-    max-width: 700px; /* Limite la largeur du paragraphe */
-    margin: auto; /* Centre le paragraphe */
-    color: #666; /* Couleur grise */
-    font-size: 17px; /* Taille du texte */
-    line-height: 1.8; /* Espace entre les lignes */
+/* Supprimer les marges supérieures des titres et paragraphes */
+h1, h2, h3, p {
+    margin-top: 0;
 }
 
-
-/* =========================================
-   WHAT WE OFFER
-   Présente les produits et avantages proposés.
-========================================= */
-
-/* Section What We Offer */
-.what-we-offer {
-    background-color: #f8efe5; /* Fond beige */
-    padding: 85px 8%; /* Espace intérieur */
-    text-align: center; /* Centre les éléments */
-}
-
-/* Titre What We Offer */
-.what-we-offer h2 {
-    color: #263f32; /* Vert foncé */
-    font-size: 36px; /* Taille du titre */
-    margin-bottom: 45px; /* Espace sous le titre */
-}
-
-/*
-   Conteneur des quatre cartes.
-   CSS Grid permet de créer une grille
-   avec quatre colonnes de même largeur.
-*/
-.offer-container {
-    display: grid; /* Active CSS Grid */
-    grid-template-columns: repeat(4, 1fr); /* Quatre colonnes égales */
-    gap: 22px; /* Espace entre les cartes */
-}
-
-/* Style général de chaque carte */
-.offer-card {
-    background-color: white; /* Fond blanc */
-    padding: 35px 20px; /* Espace intérieur de la carte */
-    border-radius: 20px; /* Coins arrondis */
-    transition: transform 0.3s ease; /* Animation fluide */
-}
-
-/*
-   Effet au passage de la souris :
-   la carte se déplace légèrement vers le haut.
-*/
-.offer-card:hover {
-    transform: translateY(-8px);
-}
-
-/* Titres des cartes */
-.offer-card h3 {
-    color: #263f32; /* Vert foncé */
-    font-size: 21px; /* Taille du titre */
+/* Style général des titres secondaires */
+h2 {
+    font-size: 32px; /* Taille du titre */
+    color: #304638; /* Couleur vert foncé */
     margin-bottom: 15px; /* Espace sous le titre */
 }
 
-/* Descriptions des cartes */
-.offer-card p {
-    color: #888; /* Gris clair */
-    font-size: 15px; /* Taille du texte */
-    line-height: 1.6; /* Espace entre les lignes */
-}
-
-
-/* =========================================
-   OUR PROMISE
-   Section finale avec le slogan de la marque.
-========================================= */
-
-/* Fond et disposition de la section finale */
-.our-promise {
-    background-color: #263f32; /* Fond vert foncé */
-    padding: 75px 15%; /* Espace intérieur */
-    text-align: center; /* Centre le contenu */
-    color: white; /* Couleur du texte par défaut */
-}
-
-/* Titre principal */
-.our-promise h2 {
-    font-size: 35px; /* Taille du titre */
-    margin-bottom: 20px; /* Espace sous le titre */
-}
-
-/* Paragraphe */
-.our-promise p {
-    color: #e5e5e5; /* Gris très clair */
+/* Style général des paragraphes */
+p {
+    color: #666; /* Couleur gris foncé */
     font-size: 16px; /* Taille du texte */
-    margin-bottom: 25px; /* Espace sous le paragraphe */
-}
-
-/* Slogan de PAW & CO. */
-.our-promise h3 {
-    color: #e5b6b6; /* Rose doux */
-    font-size: 17px; /* Taille du slogan */
 }
 
 
-/* =========================================
-   RESPONSIVE DESIGN
-   Adapte la page aux tablettes et téléphones.
-========================================= */
+/* =====================================
+   2. HEADER ET NAVIGATION
+===================================== */
 
-/*
-   @media (max-width: 900px) :
-   Ces règles s'appliquent lorsque la largeur
-   de l'écran est inférieure ou égale à 900px.
-*/
+/* Organiser la barre de navigation */
+header {
+    background-color: #263f32; /* Fond vert foncé */
+    padding: 20px 7%; /* Espacement intérieur */
+    display: flex; /* Aligner les éléments horizontalement */
+    justify-content: space-between; /* Séparer le logo et le menu */
+    align-items: center; /* Centrer verticalement les éléments */
+}
+
+/* Modifier la couleur du logo */
+header h2,
+header .logo {
+    color: white; /* Texte blanc */
+    margin: 0; /* Supprimer la marge */
+}
+
+/* Organiser les liens du menu */
+nav {
+    display: flex; /* Afficher les liens sur une ligne */
+    gap: 30px; /* Espace entre les liens */
+}
+
+/* Style des liens de navigation */
+nav a {
+    color: white; /* Couleur blanche */
+    text-decoration: none; /* Supprimer le soulignement */
+    font-weight: bold; /* Mettre le texte en gras */
+    transition: 0.3s; /* Ajouter une transition douce */
+}
+
+/* Changer la couleur au passage de la souris */
+nav a:hover {
+    color: #e8b7bd; /* Couleur rose */
+}
+
+
+/* =====================================
+   3. HERO SECTION
+===================================== */
+
+/* Organiser la première section de la page */
+.about-hero {
+    padding: 65px 8%; /* Espacement intérieur */
+    display: flex; /* Placer le texte et l'image côte à côte */
+    align-items: center; /* Centrer verticalement */
+    justify-content: space-between; /* Répartir l'espace */
+    gap: 45px; /* Espace entre le texte et l'image */
+}
+
+/* Donner de l'espace au contenu textuel */
+.about-content {
+    flex: 1; /* Occuper l'espace disponible */
+}
+
+/* Style du petit texte au-dessus du titre */
+.subtitle {
+    color: #bb858d; /* Couleur rose */
+    font-size: 14px; /* Petite taille */
+    font-weight: bold; /* Texte en gras */
+    letter-spacing: 3px; /* Espacer les lettres */
+    text-transform: uppercase; /* Mettre en majuscules */
+}
+
+/* Style du grand titre principal */
+.about-content h1 {
+    font-size: 46px; /* Grande taille */
+    line-height: 1.2; /* Réduire l'espace entre les lignes */
+    margin: 20px 0; /* Ajouter des marges verticales */
+    color: #263f32; /* Vert foncé */
+}
+
+/* Limiter la largeur du paragraphe */
+.about-content p {
+    max-width: 480px; /* Définir une largeur maximale */
+}
+
+/* Organiser l'image principale */
+.about-image {
+    width: 48%; /* Occuper 48% de la largeur */
+    height: 390px; /* Définir la hauteur */
+    object-fit: cover; /* Remplir le cadre sans déformation */
+    border-radius: 20px; /* Arrondir les coins */
+}
+
+
+/* =====================================
+   4. OUR STORY
+===================================== */
+
+/* Organiser la section Notre histoire */
+.our-story {
+    padding: 70px 8%; /* Espacement intérieur */
+    background-color: #fffdf9; /* Fond blanc cassé */
+    display: flex; /* Placer l'image et le texte côte à côte */
+    align-items: center; /* Centrer verticalement */
+    gap: 55px; /* Espace entre les éléments */
+}
+
+/* Style de l'image de cette section */
+.story-image {
+    width: 45%; /* Largeur de l'image */
+    height: 350px; /* Hauteur de l'image */
+    object-fit: cover; /* Adapter l'image au cadre */
+    border-radius: 20px; /* Coins arrondis */
+}
+
+/* Organiser le texte de la section */
+.story-content {
+    flex: 1; /* Utiliser l'espace disponible */
+}
+
+/* Ajouter un espace sous le titre */
+.story-content h2 {
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   5. OUR MISSION
+===================================== */
+
+/* Présenter la mission au centre */
+.our-mission {
+    padding: 65px 15%; /* Espacement intérieur */
+    text-align: center; /* Centrer le texte */
+    background-color: #e9eee5; /* Fond vert très clair */
+}
+
+/* Limiter la largeur du paragraphe */
+.our-mission p {
+    max-width: 700px; /* Largeur maximale */
+    margin: auto; /* Centrer le paragraphe */
+}
+
+
+/* =====================================
+   6. WHAT WE OFFER
+===================================== */
+
+/* Organiser la section des services */
+.what-we-offer {
+    padding: 70px 8%; /* Espacement intérieur */
+    text-align: center; /* Centrer le contenu */
+}
+
+/* Organiser les quatre cartes */
+.offer-container {
+    display: grid; /* Utiliser une grille */
+    grid-template-columns: repeat(4, 1fr); /* Quatre colonnes égales */
+    gap: 22px; /* Espace entre les cartes */
+    margin-top: 35px; /* Espace au-dessus des cartes */
+}
+
+/* Style de chaque carte */
+.offer-card {
+    background-color: #fffdf9; /* Fond blanc cassé */
+    padding: 30px 20px; /* Espacement intérieur */
+    border-radius: 18px; /* Coins arrondis */
+    border: 1px solid #f0e5dc; /* Bordure légère */
+    transition: 0.3s; /* Animation douce */
+}
+
+/* Effet au passage de la souris */
+.offer-card:hover {
+    transform: translateY(-7px); /* Déplacer la carte vers le haut */
+    box-shadow: 0 10px 25px rgba(38, 63, 50, 0.10); /* Ajouter une ombre */
+}
+
+/* Style des titres des cartes */
+.offer-card h3 {
+    color: #bb858d; /* Couleur rose */
+    font-size: 20px; /* Taille du titre */
+    margin-bottom: 12px; /* Espace sous le titre */
+}
+
+/* Style des paragraphes des cartes */
+.offer-card p {
+    font-size: 14px; /* Taille du texte */
+}
+
+
+/* =====================================
+   7. OUR PROMISE
+===================================== */
+
+/* Créer une section de conclusion */
+.our-promise {
+    padding: 65px 15%; /* Espacement intérieur */
+    text-align: center; /* Centrer le contenu */
+    background-color: #263f32; /* Fond vert foncé */
+}
+
+/* Couleur du titre */
+.our-promise h2 {
+    color: white; /* Titre blanc */
+}
+
+/* Couleur du paragraphe */
+.our-promise p {
+    color: #f4e9e4; /* Texte beige clair */
+}
+
+
+/* =====================================
+   8. FOOTER
+===================================== */
+
+/* Organiser le pied de page */
+footer {
+    background-color: #1e3328; /* Fond vert foncé */
+    color: white; /* Texte blanc */
+    text-align: center; /* Centrer le texte */
+    padding: 25px; /* Espacement intérieur */
+}
+
+/* Style du texte du footer */
+footer p {
+    color: #eee5df; /* Couleur beige clair */
+    margin: 0; /* Supprimer la marge */
+}
+
+
+/* =====================================
+   9. RESPONSIVE DESIGN
+===================================== */
+
+/* Adapter le site aux écrans de taille moyenne */
 @media (max-width: 900px) {
 
-    /* Les sections deviennent verticales */
-    .about-hero,
-    .our-story {
-        flex-direction: column; /* Image sous le texte */
-        padding: 60px 7%; /* Réduit les marges */
-        text-align: center; /* Centre le texte */
-    }
-
-    /* Réduit la taille du grand titre */
-    .about-content h1 {
-        font-size: 36px;
-    }
-
-    /* Les images occupent toute la largeur */
-    .about-image,
-    .story-image {
-        width: 100%;
-    }
-
-    /* La grille passe à deux colonnes */
+    /* Afficher deux cartes par ligne */
     .offer-container {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    /* Réduire l'espace entre les éléments */
+    .about-hero,
+    .our-story {
+        gap: 30px;
+    }
+
+    /* Réduire la taille du grand titre */
+    .about-content h1 {
+        font-size: 36px;
+    }
 }
 
-/*
-   @media (max-width: 550px) :
-   Ces règles s'appliquent aux petits écrans.
-*/
-@media (max-width: 550px) {
+/* Adapter le site aux téléphones */
+@media (max-width: 600px) {
 
-    /* Réduit les espaces de la section principale */
-    .about-hero {
+    /* Organiser le header verticalement */
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* Permettre aux liens de passer à la ligne */
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Afficher le texte et l'image verticalement */
+    .about-hero,
+    .our-story {
+        flex-direction: column;
         padding: 45px 6%;
     }
 
-    /* Réduit davantage le titre */
-    .about-content h1 {
-        font-size: 30px;
-    }
-
-    /* Réduit la hauteur des images */
-    .about-image img,
-    .story-image img {
+    /* Adapter les images à la largeur du téléphone */
+    .about-image,
+    .story-image {
+        width: 100%;
         height: 260px;
     }
 
-    /* Réduit les espaces de Our Story */
-    .our-story {
-        padding: 55px 6%;
+    /* Réduire la taille du titre */
+    .about-content h1 {
+        font-size: 32px;
     }
 
-    /* Réduit les espaces des autres sections */
-    .our-mission,
-    .what-we-offer,
-    .our-promise {
-        padding: 55px 7%;
-    }
-
-    /* Les cartes s'affichent sur une seule colonne */
+    /* Afficher une seule carte par ligne */
     .offer-container {
         grid-template-columns: 1fr;
     }
 
-    /* Réduit le titre final */
-    .our-promise h2 {
-        font-size: 27px;
+    /* Réduire les espacements des sections */
+    .our-mission,
+    .our-promise {
+        padding: 45px 7%;
     }
 }
-
-
-}
-
-
-
