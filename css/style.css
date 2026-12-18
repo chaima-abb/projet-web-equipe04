@@ -764,18 +764,19 @@ header nav ul a {
 
 /* =========================================
    8. PAGE CONTACT
-   Formulaire de contact
 ========================================= */
 
-/* Introduction de la page Contact */
+/* 8.1 Contact Section */
+
 #contact-section {
     padding: 70px 7%;
     background-color: #F5EBDD;
 }
 
-/* Carte du formulaire */
+/* 8.2 Contact Card */
+
 .contact-card {
-    max-width: 950px;
+    max-width: 1050px;
     margin: 0 auto;
     padding: 45px 50px;
     background-color: #FFFDF9;
@@ -783,7 +784,8 @@ header nav ul a {
     box-shadow: 0 8px 25px rgba(38, 61, 50, 0.10);
 }
 
-/* Titre du formulaire */
+/* 8.3 Contact Heading */
+
 .contact-heading {
     text-align: center;
     margin-bottom: 35px;
@@ -808,13 +810,13 @@ header nav ul a {
     font-size: 15px;
 }
 
-/* Afficher deux champs sur la même ligne */
+/* 8.4 Form Layout */
+
 .contact-row {
     display: flex;
     gap: 25px;
 }
 
-/* Organisation des champs */
 .contact-field {
     flex: 1;
     display: flex;
@@ -823,16 +825,18 @@ header nav ul a {
     margin-bottom: 22px;
 }
 
-/* Labels du formulaire */
-.contact-field label {
+/* 8.5 Labels */
+
+.contact-field > label {
     color: #263D32;
     font-size: 14px;
     font-weight: bold;
     margin-bottom: 9px;
 }
 
-/* Champs de saisie */
-.contact-field input,
+/* 8.6 Input Fields */
+
+.contact-field input:not([type="radio"]):not([type="checkbox"]),
 .contact-field select,
 .contact-field textarea {
     width: 100%;
@@ -845,9 +849,9 @@ header nav ul a {
     font-size: 14px;
     outline: none;
     transition: 0.3s;
+    box-sizing: border-box;
 }
 
-/* Effet lorsque le champ est sélectionné */
 .contact-field input:focus,
 .contact-field select:focus,
 .contact-field textarea:focus {
@@ -855,13 +859,52 @@ header nav ul a {
     box-shadow: 0 0 0 3px rgba(183, 124, 131, 0.12);
 }
 
-/* Zone du message */
 .contact-field textarea {
     resize: vertical;
     min-height: 130px;
 }
 
-/* Boutons du formulaire */
+/* 8.7 Gender and Interests */
+
+.choice-group {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 8px;
+}
+
+.choice-group label {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    color: #263D32;
+    font-size: 14px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.choice-group input[type="radio"],
+.choice-group input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+    padding: 0;
+    accent-color: #B77C83;
+    cursor: pointer;
+}
+
+/* 8.8 Validation Messages */
+
+.contact-field span {
+    color: #D95375;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+/* 8.9 Contact Buttons */
+
 .contact-buttons {
     display: flex;
     justify-content: center;
@@ -869,7 +912,7 @@ header nav ul a {
     margin-top: 10px;
 }
 
-.contact-buttons input {
+.contact-buttons button {
     padding: 13px 28px;
     border: none;
     border-radius: 25px;
@@ -879,69 +922,31 @@ header nav ul a {
     transition: 0.3s;
 }
 
-/* Bouton d'envoi */
-.contact-buttons input[type="submit"] {
+.contact-buttons button[type="submit"] {
     background-color: #263D32;
     color: white;
 }
 
-.contact-buttons input[type="submit"]:hover {
+.contact-buttons button[type="submit"]:hover {
     background-color: #B77C83;
     transform: translateY(-2px);
 }
 
-/* Bouton de réinitialisation */
-.contact-buttons input[type="reset"] {
+.contact-buttons button[type="reset"] {
     background-color: #E8B6B9;
     color: #263D32;
 }
 
-.contact-buttons input[type="reset"]:hover {
+.contact-buttons button[type="reset"]:hover {
     background-color: #D99DA3;
     transform: translateY(-2px);
 }
 
-/* Gender and Interests */
-
-.choice-group {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 25px;
-    margin-top: 12px;
-}
-
-.choice-group label {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    margin: 0;
-    cursor: pointer;
-    font-weight: normal;
-}
-
-.choice-group input[type="radio"],
-.choice-group input[type="checkbox"] {
-    width: auto;
-    height: auto;
-    margin: 0;
-    accent-color: #d889a5;
-    cursor: pointer;
-}
-
-/* Error Messages */
-
-.contact-field span {
-    display: block;
-    color: #d95375;
-    font-size: 13px;
-    margin-top: 6px;
-}
-
-/* Results Table */
+/* 8.10 Results Table */
 
 #results-section {
-    padding: 50px 5%;
+    padding: 60px 7%;
+    background-color: #FFFDF9;
 }
 
 .table-container {
@@ -958,20 +963,19 @@ header nav ul a {
 #tableResultats th,
 #tableResultats td {
     padding: 12px;
-    border: 1px solid #eadde0;
+    border: 1px solid #E5D8CE;
     text-align: center;
+    font-size: 13px;
 }
 
 #tableResultats th {
-    background-color: #f5e4ea;
-    color: #493b40;
+    background-color: #E8B6B9;
+    color: #263D32;
 }
 
 #tableResultats td {
     background-color: white;
 }
-
-
 
 /* =========================================
    9. FOOTER
