@@ -1339,9 +1339,12 @@ footer p {
         flex-direction: column;
     }
 
-    .contact-buttons input {
-        width: 100%;
-    }
+   .contact-buttons button {
+    width: 100%;
+   }
+   .choice-group {
+    gap: 15px;
+}
 
     /* Footer */
     .footer-content {
