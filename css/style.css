@@ -1,6 +1,23 @@
 
 /* =========================================
-   1. STYLE GENERAL
+0. IMPORTATION POLICES ET VARIABLES CSS
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+    --couleur-principale: #263D32;
+    --couleur-secondaire: #E8B6B9;
+    --couleur-accent: #B77C83;
+    --couleur-fond: #F5EBDD;
+    --couleur-fond-clair: #FFFDF9;
+    --police-texte: 'Poppins', Arial, sans-serif;
+    --police-titre: 'Playfair Display', Georgia, serif;
+}
+
+
+/* =========================================
+1. STYLE GENERAL
    Paramètres généraux du site
 ========================================= */
 
@@ -11,9 +28,10 @@
 body {
     margin: 0;
     padding: 0;
-    background-color: #F5EBDD;
-    color: #263D32;
-    font-family: Arial, sans-serif;
+    background-color: var(--couleur-fond);
+    color: var(--couleur-principale);
+    font-family: var(--police-texte);
+    font-size: 1rem;
     line-height: 1.7;
     overflow-x: hidden;
 }
@@ -28,13 +46,16 @@ a {
 
 
 /* =========================================
-   2. HEADER ET NAVIGATION
+2. HEADER ET NAVIGATION
    Barre de navigation commune aux pages
 ========================================= */
 
 header {
-    background-color: #263D32;
-    color: #F5EBDD;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--couleur-principale);
+    color: var(--couleur-fond);
     padding: 22px 7%;
     display: flex;
     justify-content: space-between;
@@ -42,35 +63,26 @@ header {
     box-shadow: 0 4px 15px rgba(38, 61, 50, 0.12);
 }
 
-/* Navigation contenant le logo et le menu */
+/* Navigation */
 header nav {
-    width: 100%;
+    width: auto;
     display: flex;
-    justify-content: space-between;
     align-items: center;
 }
 
-/* Logo utilisé dans les pages About et Adoption */
-header nav .logo {
-    color: #E8B6B9;
-    font-size: 25px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    text-decoration: none;
-}
-
-/* Logo et slogan des autres pages */
+/* Logo et slogan */
 .logo h1 {
     margin: 0;
-    color: #F5EBDD;
-    font-size: 32px;
+    color: var(--couleur-fond);
+    font-family: var(--police-titre);
+    font-size: 2rem;
     letter-spacing: 3px;
 }
 
 .logo p {
     margin: 6px 0 0;
-    color: #E8B6B9;
-    font-size: 10px;
+    color: var(--couleur-secondaire);
+    font-size: 0.65rem;
     letter-spacing: 2px;
     font-weight: bold;
 }
@@ -87,37 +99,34 @@ nav ul {
 
 /* Liens de navigation */
 nav a {
-    color: #F5EBDD;
+    color: var(--couleur-fond);
     text-decoration: none;
-    font-size: 14px;
+    font-size: 0.9rem;
     font-weight: bold;
-    transition: color 0.3s;
+    transition: color 0.3s ease;
 }
 
 /* Effet au survol */
 nav a:hover {
-    color: #E8B6B9;
-}
-
-/* Liens du menu dans les pages avec logo intégré */
-header nav ul a {
-    color: #F5EBDD;
+    color: var(--couleur-secondaire);
 }
 
 
 /* =========================================
-   3. PAGE HOME - HERO
+3. PAGE HOME - HERO
    Section principale de bienvenue
 ========================================= */
 
 .hero {
-    background: linear-gradient(
+    background-image: linear-gradient(
         135deg,
-        #F5EBDD 0%,
-        #F2DADB 100%
-    );
+        rgba(245, 235, 221, 0.92) 0%,
+        rgba(242, 218, 219, 0.92) 100%
+    ), url('../images/dogs.jpg');
+    background-size: cover;
+    background-position: center;
     text-align: center;
-    padding: 135px 20px;
+    padding: 135px 5vw;
     position: relative;
 }
 
@@ -128,8 +137,8 @@ header nav ul a {
 
 /* Petit texte au-dessus du titre */
 .hero-subtitle {
-    color: #B77C83;
-    font-size: 12px;
+    color: var(--couleur-accent);
+    font-size: 0.75rem;
     font-weight: bold;
     letter-spacing: 4px;
     margin-bottom: 20px;
@@ -137,11 +146,11 @@ header nav ul a {
 
 /* Titre principal */
 .hero h2 {
-    font-family: Georgia, serif;
-    font-size: 56px;
+    font-family: var(--police-titre);
+    font-size: 3.5rem;
     font-weight: normal;
     line-height: 1.2;
-    color: #263D32;
+    color: var(--couleur-principale);
     margin: 22px 0;
     letter-spacing: -1px;
 }
@@ -149,8 +158,8 @@ header nav ul a {
 /* Deuxième partie du titre */
 .hero h2 span {
     display: block;
-    color: #B77C83;
-    font-family: Georgia, serif;
+    color: var(--couleur-accent);
+    font-family: var(--police-titre);
     font-style: italic;
 }
 
@@ -160,7 +169,7 @@ header nav ul a {
     display: block;
     width: 55px;
     height: 3px;
-    background-color: #E8B6B9;
+    background-color: var(--couleur-secondaire);
     margin: 22px auto;
 }
 
@@ -169,20 +178,20 @@ header nav ul a {
     max-width: 520px;
     margin: auto;
     color: #657267;
-    font-size: 17px;
+    font-size: 1.05rem;
     line-height: 1.9;
 }
 
 /* Bouton principal */
 .hero-button {
     display: inline-block;
-    background-color: #263D32;
-    color: #F5EBDD;
+    background-color: var(--couleur-principale);
+    color: var(--couleur-fond);
     padding: 16px 38px;
     text-decoration: none;
     border-radius: 4px;
     margin-top: 28px;
-    font-size: 13px;
+    font-size: 0.85rem;
     font-weight: bold;
     letter-spacing: 1.5px;
     transition: all 0.3s ease;
@@ -190,14 +199,14 @@ header nav ul a {
 
 /* Effet du bouton */
 .hero-button:hover {
-    background-color: #E8B6B9;
-    color: #263D32;
+    background-color: var(--couleur-secondaire);
+    color: var(--couleur-principale);
     transform: translateY(-3px);
 }
 
 
 /* =========================================
-   4. CATEGORIES ET TITRES DE SECTIONS
+4. CATEGORIES ET TITRES DE SECTIONS
    Présentation des catégories Dogs et Cats
 ========================================= */
 
@@ -208,7 +217,7 @@ header nav ul a {
 
 /* Titres et descriptions des sections */
 .section-heading h2 {
-    font-size: 32px;
+    font-size: 2rem;
     margin-bottom: 10px;
 }
 
@@ -219,8 +228,8 @@ header nav ul a {
 /* Petit titre rose */
 .section-subtitle,
 .subtitle {
-    color: #B77C83;
-    font-size: 12px;
+    color: var(--couleur-accent);
+    font-size: 0.75rem;
     font-weight: bold;
     letter-spacing: 3px;
 }
@@ -247,21 +256,26 @@ header nav ul a {
     height: 220px;
     object-fit: cover;
     border-radius: 15px;
+    transition: opacity 0.3s ease;
+}
+
+.category-card img:hover {
+    opacity: 0.88;
 }
 
 .category-card h3 {
-    font-size: 22px;
+    font-size: 1.35rem;
 }
 
 .category-card a {
-    color: #263D32;
+    color: var(--couleur-principale);
     font-weight: bold;
     text-decoration: none;
 }
 
 
 /* =========================================
-   5. PRODUITS
+5. PRODUITS
    Produits affichés dans Home et Shop
 ========================================= */
 
@@ -295,11 +309,16 @@ header nav ul a {
     height: 200px;
     object-fit: cover;
     border-radius: 15px;
+    transition: opacity 0.3s ease;
+}
+
+.product-card img:hover {
+    opacity: 0.88;
 }
 
 /* Nom du produit */
 .product-card h3 {
-    color: #263D32;
+    color: var(--couleur-principale);
 }
 
 /* Description du produit */
@@ -309,24 +328,24 @@ header nav ul a {
 
 /* Prix du produit */
 .product-card span {
-    color: #B77C83;
+    color: var(--couleur-accent);
     font-weight: bold;
 }
 
 /* Liens Order Now dans Shop */
 .product-card a {
-    color: #263D32;
+    color: var(--couleur-principale);
     font-weight: bold;
     text-decoration: none;
 }
 
 .product-card a:hover {
-    color: #B77C83;
+    color: var(--couleur-accent);
 }
 
 
 /* =========================================
-   6. PAGE ABOUT
+6. PAGE ABOUT
    Présentation de PAW & CO.
 ========================================= */
 
@@ -346,9 +365,10 @@ header nav ul a {
 }
 
 /* Titre principal About */
-.about-content h1 {
-    color: #263D32;
-    font-size: 46px;
+.about-content h1,
+.about-content h2 {
+    color: var(--couleur-principale);
+    font-size: 2.8rem;
     line-height: 1.2;
     margin-bottom: 25px;
 }
@@ -356,7 +376,7 @@ header nav ul a {
 /* Texte de présentation */
 .about-content p:not(.subtitle) {
     color: #777;
-    font-size: 17px;
+    font-size: 1.05rem;
     line-height: 1.8;
 }
 
@@ -383,7 +403,7 @@ header nav ul a {
     display: flex;
     align-items: center;
     gap: 70px;
-    background-color: #FFFDF9;
+    background-color: var(--couleur-fond-clair);
 }
 
 .story-image {
@@ -405,14 +425,14 @@ header nav ul a {
 }
 
 .story-content h2 {
-    color: #263D32;
-    font-size: 35px;
+    color: var(--couleur-principale);
+    font-size: 2.2rem;
     margin-bottom: 25px;
 }
 
 .story-content p:not(.subtitle) {
     color: #777;
-    font-size: 16px;
+    font-size: 1rem;
     line-height: 1.9;
     margin-bottom: 15px;
 }
@@ -425,8 +445,8 @@ header nav ul a {
 }
 
 .our-mission h2 {
-    color: #263D32;
-    font-size: 36px;
+    color: var(--couleur-principale);
+    font-size: 2.25rem;
     margin-bottom: 20px;
 }
 
@@ -434,7 +454,7 @@ header nav ul a {
     max-width: 700px;
     margin: auto;
     color: #666;
-    font-size: 17px;
+    font-size: 1.05rem;
     line-height: 1.8;
 }
 
@@ -446,8 +466,8 @@ header nav ul a {
 }
 
 .what-we-offer h2 {
-    color: #263D32;
-    font-size: 36px;
+    color: var(--couleur-principale);
+    font-size: 2.25rem;
     margin-bottom: 45px;
 }
 
@@ -469,46 +489,46 @@ header nav ul a {
 }
 
 .offer-card h3 {
-    color: #263D32;
-    font-size: 21px;
+    color: var(--couleur-principale);
+    font-size: 1.3rem;
     margin-bottom: 15px;
 }
 
 .offer-card p {
     color: #888;
-    font-size: 15px;
+    font-size: 0.95rem;
     line-height: 1.6;
 }
 
 /* Section Our Promise */
 .our-promise {
-    background-color: #263D32;
+    background-color: var(--couleur-principale);
     padding: 75px 15%;
     text-align: center;
     color: white;
 }
 
 .our-promise h2 {
-    color: #F5EBDD;
-    font-size: 35px;
+    color: var(--couleur-fond);
+    font-size: 2.2rem;
     margin-bottom: 20px;
 }
 
 .our-promise p {
     color: #E5E5E5;
-    font-size: 16px;
+    font-size: 1rem;
     margin-bottom: 25px;
 }
 
 .our-promise h3 {
-    color: #E8B6B9;
-    font-size: 20px;
+    color: var(--couleur-secondaire);
+    font-size: 1.25rem;
     margin-top: 25px;
 }
 
 
 /* =========================================
-   7. PAGE ADOPTION
+7. PAGE ADOPTION / GALLERY
    Présentation des animaux à adopter
 ========================================= */
 
@@ -528,28 +548,29 @@ header nav ul a {
 
 .adoption-hero-content .subtitle {
     color: #BB858D;
-    font-size: 13px;
+    font-size: 0.8rem;
     font-weight: bold;
     letter-spacing: 3px;
 }
 
-.adoption-hero-content h1 {
-    color: #263D32;
-    font-size: 48px;
+.adoption-hero-content h1,
+.adoption-hero-content h2 {
+    color: var(--couleur-principale);
+    font-size: 3rem;
     line-height: 1.2;
     margin: 20px 0;
 }
 
 .adoption-hero-content p {
     max-width: 450px;
-    font-size: 16px;
+    font-size: 1rem;
     line-height: 1.8;
 }
 
 /* Bouton Adoption */
 .adoption-btn {
     display: inline-block;
-    background-color: #263D32;
+    background-color: var(--couleur-principale);
     color: white;
     text-decoration: none;
     padding: 13px 28px;
@@ -572,6 +593,7 @@ header nav ul a {
     overflow: hidden;
     border-radius: 25px;
     box-shadow: 0 12px 30px rgba(38, 63, 50, 0.12);
+    margin: 0;
 }
 
 .adoption-hero-image img {
@@ -585,23 +607,23 @@ header nav ul a {
 .pets-section {
     padding: 75px 8%;
     text-align: center;
-    background-color: #FFFDF9;
+    background-color: var(--couleur-fond-clair);
 }
 
 .pets-section .subtitle {
     color: #BB858D;
-    font-size: 13px;
+    font-size: 0.8rem;
     font-weight: bold;
     letter-spacing: 3px;
 }
 
 .pets-section h2 {
-    font-size: 34px;
+    font-size: 2.1rem;
     margin: 12px 0;
 }
 
 .section-description {
-    font-size: 15px;
+    font-size: 0.95rem;
     margin-bottom: 35px;
 }
 
@@ -643,19 +665,19 @@ header nav ul a {
 
 .pet-type {
     color: #BB858D;
-    font-size: 12px;
+    font-size: 0.75rem;
     font-weight: bold;
     letter-spacing: 2px;
 }
 
 .pet-info h3 {
-    color: #263D32;
-    font-size: 23px;
+    color: var(--couleur-principale);
+    font-size: 1.45rem;
     margin: 10px 0;
 }
 
 .pet-info p {
-    font-size: 14px;
+    font-size: 0.88rem;
     line-height: 1.6;
     margin-bottom: 10px;
 }
@@ -663,13 +685,13 @@ header nav ul a {
 /* Bouton Adopt Me */
 .pet-btn {
     display: inline-block;
-    background-color: #263D32;
+    background-color: var(--couleur-principale);
     color: white;
     text-decoration: none;
     padding: 10px 24px;
     border-radius: 25px;
     margin-top: 10px;
-    font-size: 14px;
+    font-size: 0.88rem;
     font-weight: bold;
     transition: 0.3s;
 }
@@ -709,22 +731,23 @@ header nav ul a {
 
 .gift-content .subtitle {
     color: #BB858D;
-    font-size: 13px;
+    font-size: 0.8rem;
     font-weight: bold;
     letter-spacing: 3px;
 }
 
 .gift-content h2 {
-    font-size: 32px;
+    font-size: 2rem;
     line-height: 1.3;
     margin: 15px 0;
 }
 
 .gift-content p {
-    font-size: 15px;
+    font-size: 0.95rem;
 }
 
-.gift-content ul {
+.gift-content ul,
+.gift-content ol {
     padding-left: 22px;
     color: #666;
     line-height: 2;
@@ -740,22 +763,23 @@ header nav ul a {
 .adoption-message {
     padding: 75px 15%;
     text-align: center;
-    background-color: #FFFDF9;
+    background-color: var(--couleur-fond-clair);
 }
 
 .adoption-message .subtitle {
     color: #BB858D;
-    font-size: 13px;
+    font-size: 0.8rem;
     font-weight: bold;
     letter-spacing: 3px;
 }
 
 .adoption-message h2 {
-    font-size: 36px;
+    font-size: 2.25rem;
     margin: 15px 0;
 }
 
-.adoption-message p {
+.adoption-message p,
+.adoption-message blockquote {
     max-width: 700px;
     margin: 15px auto 25px;
     line-height: 1.8;
@@ -763,28 +787,22 @@ header nav ul a {
 
 
 /* =========================================
-   8. PAGE CONTACT
+8. PAGE CONTACT
 ========================================= */
-
-/* 8.1 Contact Section */
 
 #contact-section {
     padding: 70px 7%;
-    background-color: #F5EBDD;
+    background-color: var(--couleur-fond);
 }
-
-/* 8.2 Contact Card */
 
 .contact-card {
     max-width: 1050px;
     margin: 0 auto;
     padding: 45px 50px;
-    background-color: #FFFDF9;
+    background-color: var(--couleur-fond-clair);
     border-radius: 20px;
     box-shadow: 0 8px 25px rgba(38, 61, 50, 0.10);
 }
-
-/* 8.3 Contact Heading */
 
 .contact-heading {
     text-align: center;
@@ -792,25 +810,23 @@ header nav ul a {
 }
 
 .contact-heading p:first-child {
-    color: #B77C83;
-    font-size: 12px;
+    color: var(--couleur-accent);
+    font-size: 0.75rem;
     font-weight: bold;
     letter-spacing: 3px;
 }
 
 .contact-heading h2 {
-    color: #263D32;
-    font-family: Georgia, serif;
-    font-size: 34px;
+    color: var(--couleur-principale);
+    font-family: var(--police-titre);
+    font-size: 2.1rem;
     margin: 12px 0;
 }
 
 .contact-heading p:last-child {
     color: #777;
-    font-size: 15px;
+    font-size: 0.95rem;
 }
-
-/* 8.4 Form Layout */
 
 .contact-row {
     display: flex;
@@ -825,16 +841,12 @@ header nav ul a {
     margin-bottom: 22px;
 }
 
-/* 8.5 Labels */
-
 .contact-field > label {
-    color: #263D32;
-    font-size: 14px;
+    color: var(--couleur-principale);
+    font-size: 0.88rem;
     font-weight: bold;
     margin-bottom: 9px;
 }
-
-/* 8.6 Input Fields */
 
 .contact-field input:not([type="radio"]):not([type="checkbox"]),
 .contact-field select,
@@ -844,18 +856,17 @@ header nav ul a {
     border: 1px solid #E5D8CE;
     border-radius: 8px;
     background-color: white;
-    color: #263D32;
-    font-family: Arial, sans-serif;
-    font-size: 14px;
+    color: var(--couleur-principale);
+    font-family: var(--police-texte);
+    font-size: 0.88rem;
     outline: none;
     transition: 0.3s;
-    box-sizing: border-box;
 }
 
 .contact-field input:focus,
 .contact-field select:focus,
 .contact-field textarea:focus {
-    border-color: #B77C83;
+    border-color: var(--couleur-accent);
     box-shadow: 0 0 0 3px rgba(183, 124, 131, 0.12);
 }
 
@@ -863,8 +874,6 @@ header nav ul a {
     resize: vertical;
     min-height: 130px;
 }
-
-/* 8.7 Gender and Interests */
 
 .choice-group {
     display: flex;
@@ -880,8 +889,8 @@ header nav ul a {
     align-items: center;
     gap: 8px;
     margin: 0;
-    color: #263D32;
-    font-size: 14px;
+    color: var(--couleur-principale);
+    font-size: 0.88rem;
     font-weight: normal;
     cursor: pointer;
 }
@@ -891,19 +900,15 @@ header nav ul a {
     width: auto;
     margin: 0;
     padding: 0;
-    accent-color: #B77C83;
+    accent-color: var(--couleur-accent);
     cursor: pointer;
 }
 
-/* 8.8 Validation Messages */
-
 .contact-field span {
     color: #D95375;
-    font-size: 13px;
+    font-size: 0.82rem;
     margin-top: 6px;
 }
-
-/* 8.9 Contact Buttons */
 
 .contact-buttons {
     display: flex;
@@ -916,25 +921,25 @@ header nav ul a {
     padding: 13px 28px;
     border: none;
     border-radius: 25px;
-    font-size: 13px;
+    font-size: 0.82rem;
     font-weight: bold;
     cursor: pointer;
     transition: 0.3s;
 }
 
 .contact-buttons button[type="submit"] {
-    background-color: #263D32;
+    background-color: var(--couleur-principale);
     color: white;
 }
 
 .contact-buttons button[type="submit"]:hover {
-    background-color: #B77C83;
+    background-color: var(--couleur-accent);
     transform: translateY(-2px);
 }
 
 .contact-buttons button[type="reset"] {
-    background-color: #E8B6B9;
-    color: #263D32;
+    background-color: var(--couleur-secondaire);
+    color: var(--couleur-principale);
 }
 
 .contact-buttons button[type="reset"]:hover {
@@ -942,11 +947,10 @@ header nav ul a {
     transform: translateY(-2px);
 }
 
-/* 8.10 Results Table */
-
+/* Results Table */
 #results-section {
     padding: 60px 7%;
-    background-color: #FFFDF9;
+    background-color: var(--couleur-fond-clair);
 }
 
 .table-container {
@@ -965,41 +969,27 @@ header nav ul a {
     padding: 12px;
     border: 1px solid #E5D8CE;
     text-align: center;
-    font-size: 13px;
+    font-size: 0.82rem;
 }
 
 #tableResultats th {
-    background-color: #E8B6B9;
-    color: #263D32;
+    background-color: var(--couleur-secondaire);
+    color: var(--couleur-principale);
 }
 
 #tableResultats td {
     background-color: white;
 }
 
+
 /* =========================================
-   9. FOOTER
+9. FOOTER
    Pied de page commun
 ========================================= */
 
-/* Footer simple et footer détaillé */
-footer {
-    background-color: #263D32;
-    color: #F5EBDD;
-    text-align: center;
-    padding: 25px;
-}
-
-footer p {
-    color: #EEE5DF;
-    margin: 0;
-    font-size: 14px;
-}
-
-/* Footer détaillé des pages Home, Shop et Contact */
 .footer {
-    background-color: #263D32;
-    color: #F5EBDD;
+    background-color: var(--couleur-principale);
+    color: var(--couleur-fond);
     padding: 55px 7% 20px;
     text-align: left;
 }
@@ -1012,46 +1002,53 @@ footer p {
 }
 
 .footer-brand h2 {
-    font-size: 28px;
+    font-family: var(--police-titre);
+    font-size: 1.75rem;
     letter-spacing: 3px;
     margin-top: 0;
-    color: #F5EBDD;
+    color: var(--couleur-fond);
 }
 
 .footer-brand p {
     color: #D8D8CC;
-    font-size: 13px;
+    font-size: 0.82rem;
     line-height: 1.8;
 }
 
 .footer-brand p:first-of-type {
-    color: #E8B6B9;
-    font-size: 10px;
+    color: var(--couleur-secondaire);
+    font-size: 0.65rem;
     font-weight: bold;
     letter-spacing: 2px;
 }
 
 .footer h3 {
-    font-size: 16px;
+    font-size: 1rem;
     margin-top: 0;
     margin-bottom: 18px;
-    color: #E8B6B9;
+    color: var(--couleur-secondaire);
 }
 
-.footer-links a {
+.footer-links a,
+.footer-contact a {
     display: block;
-    color: #F5EBDD;
+    color: var(--couleur-fond);
     text-decoration: none;
-    font-size: 13px;
+    font-size: 0.82rem;
     margin-bottom: 12px;
 }
 
-.footer-links a:hover {
-    color: #E8B6B9;
+.footer-contact a {
+    display: inline;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: var(--couleur-secondaire);
 }
 
 .footer-contact p {
-    font-size: 13px;
+    font-size: 0.82rem;
     color: #D8D8CC;
     line-height: 1.8;
 }
@@ -1062,21 +1059,22 @@ footer p {
     padding-top: 20px;
 }
 
+.footer-bottom h5,
+.footer-bottom h6,
 .footer-bottom p {
-    font-size: 12px;
+    font-size: 0.75rem;
     color: #D8D8CC;
-    margin: 0;
+    margin: 4px 0;
+    font-weight: normal;
 }
 
 
 /* =========================================
-   10. RESPONSIVE DESIGN - TABLETTES
-   Adaptation aux écrans moyens
+10. RESPONSIVE DESIGN - GRANDS ECRANS / TABLETTES
 ========================================= */
 
 @media screen and (max-width: 900px) {
 
-    /* Pages About */
     .about-hero,
     .our-story {
         flex-direction: column;
@@ -1084,8 +1082,9 @@ footer p {
         text-align: center;
     }
 
-    .about-content h1 {
-        font-size: 36px;
+    .about-content h1,
+    .about-content h2 {
+        font-size: 2.25rem;
     }
 
     .about-image,
@@ -1098,14 +1097,14 @@ footer p {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    /* Page Adoption */
     .adoption-hero {
         gap: 30px;
         padding: 50px 6%;
     }
 
-    .adoption-hero-content h1 {
-        font-size: 38px;
+    .adoption-hero-content h1,
+    .adoption-hero-content h2 {
+        font-size: 2.35rem;
     }
 
     .pets-container {
@@ -1116,7 +1115,6 @@ footer p {
         gap: 30px;
     }
 
-    /* Footer */
     .footer-content {
         flex-wrap: wrap;
     }
@@ -1124,13 +1122,11 @@ footer p {
 
 
 /* =========================================
-   11. RESPONSIVE DESIGN - TABLETTES ET MOBILES
-   Adaptation du menu et des formulaires
+11. RESPONSIVE DESIGN - TABLETTES (<= 768px)
 ========================================= */
 
 @media screen and (max-width: 768px) {
 
-    /* Header */
     header {
         flex-direction: column;
         gap: 20px;
@@ -1142,29 +1138,25 @@ footer p {
         gap: 20px;
     }
 
-    /* Navigation */
     nav ul {
         flex-wrap: wrap;
         justify-content: center;
         gap: 15px;
     }
 
-    /* Hero Home */
     .hero {
         padding: 80px 20px;
     }
 
     .hero h2 {
-        font-size: 38px;
+        font-size: 2.35rem;
     }
 
-    /* Catégories et produits */
     .category-container,
     .product-container {
         flex-wrap: wrap;
     }
 
-    /* Formulaire */
     .contact-card {
         padding: 35px 25px;
     }
@@ -1176,13 +1168,11 @@ footer p {
 
 
 /* =========================================
-   12. RESPONSIVE DESIGN - MOBILES
-   Adaptation aux petits écrans
+12. RESPONSIVE DESIGN - MOBILES INTERMEDIAIRES (<= 600px)
 ========================================= */
 
 @media screen and (max-width: 600px) {
 
-    /* Header et navigation */
     header {
         padding: 20px 15px;
     }
@@ -1192,20 +1182,19 @@ footer p {
     }
 
     nav a {
-        font-size: 12px;
+        font-size: 0.78rem;
     }
 
-    /* Home */
     .hero {
         padding: 65px 18px;
     }
 
     .hero h2 {
-        font-size: 32px;
+        font-size: 2rem;
     }
 
     .hero .hero-description {
-        font-size: 14px;
+        font-size: 0.9rem;
     }
 
     .categories,
@@ -1225,13 +1214,13 @@ footer p {
         max-width: 320px;
     }
 
-    /* About */
     .about-hero {
         padding: 45px 6%;
     }
 
-    .about-content h1 {
-        font-size: 30px;
+    .about-content h1,
+    .about-content h2 {
+        font-size: 1.9rem;
     }
 
     .about-image,
@@ -1254,10 +1243,9 @@ footer p {
     }
 
     .our-promise h2 {
-        font-size: 27px;
+        font-size: 1.7rem;
     }
 
-    /* Adoption */
     .adoption-hero {
         flex-direction: column;
         text-align: center;
@@ -1269,8 +1257,9 @@ footer p {
         margin-right: auto;
     }
 
-    .adoption-hero-content h1 {
-        font-size: 34px;
+    .adoption-hero-content h1,
+    .adoption-hero-content h2 {
+        font-size: 2.1rem;
     }
 
     .adoption-hero-image {
@@ -1304,7 +1293,8 @@ footer p {
         text-align: center;
     }
 
-    .gift-content ul {
+    .gift-content ul,
+    .gift-content ol {
         display: inline-block;
         text-align: left;
     }
@@ -1314,10 +1304,9 @@ footer p {
     }
 
     .adoption-message h2 {
-        font-size: 29px;
+        font-size: 1.8rem;
     }
 
-    /* Contact */
     #contact-section {
         padding: 40px 5%;
     }
@@ -1332,23 +1321,51 @@ footer p {
     }
 
     .contact-heading h2 {
-        font-size: 27px;
+        font-size: 1.7rem;
     }
 
     .contact-buttons {
         flex-direction: column;
     }
 
-   .contact-buttons button {
-    width: 100%;
-   }
-   .choice-group {
-    gap: 15px;
-}
+    .contact-buttons button {
+        width: 100%;
+    }
 
-    /* Footer */
+    .choice-group {
+        gap: 15px;
+    }
+
     .footer-content {
         flex-direction: column;
         gap: 25px;
+    }
+}
+
+
+/* =========================================
+13. RESPONSIVE DESIGN - PETITS MOBILES (<= 480px)
+========================================= */
+
+@media screen and (max-width: 480px) {
+
+    .logo h1 {
+        font-size: 1.5rem;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    .hero h2 {
+        font-size: 1.75rem;
+    }
+
+    .section-heading h2 {
+        font-size: 1.5rem;
+    }
+
+    .contact-card {
+        padding: 22px 15px;
     }
 }
