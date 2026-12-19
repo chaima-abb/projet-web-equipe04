@@ -1,60 +1,34 @@
-🐾 PAW & CO. – Pet Lifestyle Store
+# Projet web – Equipe 04
 
-A Little More Love for Every Paw.
+## Thème
+**PAW & CO. – Pet Lifestyle Store** : Site vitrine et boutique en ligne dédiée aux accessoires, produits d'hygiène, alimentation et adoption pour chiens et chats.
 
-🌸 About the Project
+## Lien du site en ligne
+https://chaima-abbassi.github.io/projet-web-equipe04/
 
-PAW & CO. is a pet lifestyle store website designed for dog and cat lovers. It offers a friendly and stylish online experience where customers can explore pet products, discover useful accessories, and learn more about the brand.
+## Membres de l'équipe
 
-✨ Features
+| Nom et prénom | Pseudo GitHub | Rôle |
+| :--- | :--- | :--- |
+| [Nom Prénom 1] | chaima-abb | Chef de projet / Développeur JavaScript |
+| [Nom Prénom 2] | balsem362 | Intégrateur HTML / Designer CSS |
+| [Nom Prénom 3 (si 3e membre)] | [Pseudo] | [Rôle] |
 
-Home: Welcome page introducing PAW & CO.
+## Répartition des tâches
+* **[Prénom 1] (`chaima-abb`)** : Pages `index.html` et `contact.html`, fonctions JavaScript `verifierNom`, `verifierEmail`, `verifierTelephone`, `verifierDate`, `validerFormulaire`, `afficherDansTableau`.
+* **[Prénom 2] (`balsem362`)** : Pages `about.html`, `shop.html` et `gallery.html`, feuille de style `css/style.css` (responsive, variables `:root`, Grid/Flexbox), fonctions JavaScript `verifierGenre`, `verifierInterets`, `verifierMessage`, `viderFormulaire`, `supprimerLigne`.
 
-About: Information about the store and its mission.
-
-Shop: Explore pet products and accessories.
-
-Gallery: A collection of pet-related images.
-
-Contact: Contact information and communication section.
-
-Responsive Design: Designed to work on different screen sizes.
-
-🛠️ Technologies Used
-
-HTML5 – Website structure.
-
-CSS3 – Styling and responsive design.
-
-JavaScript – Interactive elements.
-
-📁 Project Structure
-
+## Arborescence du projet
+```text
 projet-web-equipe04/
-│
-├── images/
-│
 ├── index.html
 ├── about.html
 ├── shop.html
 ├── gallery.html
 ├── contact.html
-│
-├── style.css
-├── script.js
-│
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── images/
 └── README.md
-
-🚀 Live Demo
-
-Visit PAW & CO.
-
-👩‍💻 Team
-
-Developed as a collaborative web development project by:
-
-chaima-abb
-
-balsem362
-
-PAW & CO. – Because Every Paw Deserves the Best. 🐶🐱
