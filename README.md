@@ -10,16 +10,28 @@ https://chaima-abbassi.github.io/projet-web-equipe04/
 
 | Nom et prénom | Pseudo GitHub | Rôle |
 | :--- | :--- | :--- |
-| Abbassi Chaima | chaima-abb | Chef de projet & Développeur JavaScript |
-| Mansouri Balsem | balsem362 | Designer CSS & Intégrateur HTML |
-| Issaoui Islem | — | Intégrateur HTML |
-| Mathouthi Yassmine | — | Intégrateur HTML |
+| Abbassi Chaima | chaima-abb | Chef de projet & Développeur Full-Stack (HTML/CSS/JS) |
+| Mansouri Balsem | balsem362 | Designer CSS & Développeur Front-End (HTML/CSS/JS) |
+| Issaoui Islem | — | Intégrateur HTML/CSS & Développeur JS |
+| Mathouthi Yassmine | — | Intégrateur HTML/CSS & Développeur JS |
 
 ## Répartition des tâches
-* **Abbassi Chaima (`chaima-abb`)** : Conception et structure de `index.html` et `gallery.html`, architecture générale de `css/style.css`, fonctions JavaScript `verifierNom()`, `verifierEmail()`, `verifierTelephone()`, `validerFormulaire()`, `afficherDansTableau()`.
-* **Mansouri Balsem (`balsem362`)** : Conception et structure de `shop.html` et `contact.html`, mise en forme CSS des sections produits et formulaire (`css/style.css`), fonctions JavaScript `verifierDate()`, `viderFormulaire()`.
-* **Issaoui Islem** : Structure de `about.html` (sections Hero et Our Story), fonctions JavaScript `verifierGenre()`, `verifierInterets()`.
-* **Mathouthi Yassmine** : Structure de `about.html` (sections Mission, Offres et Promesse), fonctions JavaScript `verifierMessage()`, `supprimerLigne()`.
+* **Abbassi Chaima (`chaima-abb`)** :
+  * **HTML :** Conception et structure des pages `index.html` et `gallery.html`.
+  * **CSS :** Charte graphique (`:root`), header, menu sticky, footer et mise en page des sections Accueil et Galerie/Adoption.
+  * **JavaScript :** Fonctions `verifierNom()`, `validerFormulaire()` et `afficherDansTableau()`.
+* **Mansouri Balsem (`balsem362`)** :
+  * **HTML :** Conception et structure des pages `shop.html` et `contact.html`.
+  * **CSS :** Mise en page des grilles de produits, du formulaire de contact, du tableau dynamique et des règles responsive.
+  * **JavaScript :** Fonctions `verifierEmail()`, `verifierTelephone()` et `viderFormulaire()`.
+* **Issaoui Islem** :
+  * **HTML :** Réalisation des sections Hero et Our Story de la page `about.html`.
+  * **CSS :** Mise en forme Flexbox et responsive de la première partie de `about.html`.
+  * **JavaScript :** Fonctions `verifierDate()` et `verifierGenre()`.
+* **Mathouthi Yassmine** :
+  * **HTML :** Réalisation des sections Our Mission, What We Offer et Our Promise de la page `about.html`.
+  * **CSS :** Mise en page CSS Grid de la section Offres (`.offer-container`) et de la bannière Promise.
+  * **JavaScript :** Fonctions `verifierInterets()`, `verifierMessage()` et `supprimerLigne()`.
 ## Arborescence du projet
 ```text
 projet-web-equipe04/
