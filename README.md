@@ -10,9 +10,10 @@ https://chaima-abbassi.github.io/projet-web-equipe04/
 
 | Nom et prénom | Pseudo GitHub | Rôle |
 | :--- | :--- | :--- |
-| [Nom Prénom 1] | chaima-abb | Chef de projet / Développeur JavaScript |
-| [Nom Prénom 2] | balsem362 | Intégrateur HTML / Designer CSS |
-| [Nom Prénom 3 (si 3e membre)] | [Pseudo] | [Rôle] |
+| Abbassi Chaima | chaima-abb | Chef de projet / Développeur JavaScript |
+| Mansouri Balsem| balsem362 | Intégrateur HTML / Designer CSS |
+| Issaoui islem  | [Pseudo] | [Rôle] |
+| Mathouthi yassmine| [Pseudo] | [Rôle] |
 
 ## Répartition des tâches
 * **[Prénom 1] (`chaima-abb`)** : Pages `index.html` et `contact.html`, fonctions JavaScript `verifierNom`, `verifierEmail`, `verifierTelephone`, `verifierDate`, `validerFormulaire`, `afficherDansTableau`.
